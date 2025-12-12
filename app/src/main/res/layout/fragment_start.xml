@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StartFragment"
+    android:orientation="vertical"
+    android:background="@drawable/kuchnia_polska"
+    >
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFA500"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="POLSKA KUCHNIA TRADYCYJNA"
+            android:textColor="#eeeccc"
+            android:textSize="20sp" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zacznij swoje zamowienie"
+            android:layout_gravity="center"
+            android:backgroundTint="#FFA500"
+            android:padding="15dp"
+            android:layout_margin="20dp"
+            />
+
+
+
+
+
+</LinearLayout>

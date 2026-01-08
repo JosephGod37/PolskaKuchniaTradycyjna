@@ -25,6 +25,7 @@
 
     </com.google.android.material.appbar.AppBarLayout>
         <Button
+            android:id="@+id/OrderButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Zacznij swoje zamowienie"

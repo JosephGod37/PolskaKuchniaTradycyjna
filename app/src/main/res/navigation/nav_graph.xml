@@ -18,17 +18,32 @@
         android:id="@+id/menuChoiceFragment"
         android:name="com.example.polskakuchniatradycyjna.MenuChoiceFragment"
         android:label="fragment_menu_choice"
-        tools:layout="@layout/fragment_menu_choice" />
+        tools:layout="@layout/fragment_menu_choice" >
+        <action
+            android:id="@+id/action_menuChoiceFragment_to_customMealFragment"
+            app:destination="@id/customMealFragment" />
+        <action
+            android:id="@+id/action_menuChoiceFragment_to_readyMealFragment"
+            app:destination="@id/readyMealFragment" />
+    </fragment>
     <fragment
         android:id="@+id/readyMealFragment"
         android:name="com.example.polskakuchniatradycyjna.ReadyMealFragment"
         android:label="fragment_ready_meal"
-        tools:layout="@layout/fragment_ready_meal" />
+        tools:layout="@layout/fragment_ready_meal" >
+        <action
+            android:id="@+id/action_readyMealFragment_to_summaryFragment"
+            app:destination="@id/summaryFragment" />
+    </fragment>
     <fragment
         android:id="@+id/customMealFragment"
         android:name="com.example.polskakuchniatradycyjna.CustomMealFragment"
         android:label="fragment_custom_meal"
-        tools:layout="@layout/fragment_custom_meal" />
+        tools:layout="@layout/fragment_custom_meal" >
+        <action
+            android:id="@+id/action_customMealFragment_to_summaryFragment"
+            app:destination="@id/summaryFragment" />
+    </fragment>
     <fragment
         android:id="@+id/summaryFragment"
         android:name="com.example.polskakuchniatradycyjna.SummaryFragment"

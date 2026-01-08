@@ -47,7 +47,7 @@ class CustomMealFragment : Fragment() {
                 R.id.skladnikKasza ->
                     viewModel.setDish("Kasza", 7.2)
 
-                R.id.skladnikSurówka ->
+                R.id.skladnikSurowka ->
                     viewModel.setDish("Surówka", 6.5)
             }
 

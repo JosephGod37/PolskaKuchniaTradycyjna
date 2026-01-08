@@ -9,7 +9,7 @@ import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import com.example.polskakuchniatradycyjna.databinding.FragmentReadyMealBinding
 import com.example.polskakuchniatradycyjna.vievmodel.OrderViewModel
-import kotlin.getValue
+
 
 class ReadyMealFragment : Fragment() {
 

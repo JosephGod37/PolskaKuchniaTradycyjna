@@ -57,7 +57,7 @@
                 android:textSize="16sp"/>
 
             <RadioButton
-                android:id="@+id/skladnikSurówka"
+                android:id="@+id/skladnikSurowka"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Surówka – 6.5 zł"

@@ -32,5 +32,24 @@ class MainActivity : AppCompatActivity() {
 
         val navController = navHostFragment.navController
         binding.bottomNavigationView.setupWithNavController(navController)
+
+        binding.bottomNavigationView.setOnItemSelectedListener { item ->
+            when (item.itemId) {
+                R.id.startFragment -> {
+                    navController.popBackStack(R.id.startFragment, false)
+                    true
+                }
+                R.id.menuChoiceFragment -> {
+                    navController.navigate(R.id.menuChoiceFragment)
+                    true
+                }
+                R.id.summaryFragment -> {
+                    navController.navigate(R.id.summaryFragment)
+                    true
+                }
+                else -> false
+            }
+
+        }
     }
 }

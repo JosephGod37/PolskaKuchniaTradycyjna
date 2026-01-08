@@ -1,14 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".CustomMealFragment">
+    android:orientation="vertical">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:layout_height="wrap_content"
+        android:background="#FFA500"
+        android:padding="16dp">
 
-</FrameLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="POLSKA KUCHNIA TRADYCYJNA"
+            android:textColor="#EEECCC"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Komponuj własne danie"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <RadioGroup
+            android:id="@+id/customMealGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/skladnikZiemniaki"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ziemniaki – 8.5 zł"
+                android:textSize="16sp"/>
+
+            <RadioButton
+                android:id="@+id/skladnikKasza"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kasza – 7.2 zł"
+                android:textSize="16sp"/>
+
+            <RadioButton
+                android:id="@+id/skladnikSurówka"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Surówka – 6.5 zł"
+                android:textSize="16sp"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/summaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Podsumowanie"
+            android:backgroundTint="#FFA500"
+            android:textColor="#FFFFFF"
+            android:padding="14dp"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+
+</LinearLayout>
